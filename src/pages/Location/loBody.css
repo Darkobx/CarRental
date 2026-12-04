@@ -1,0 +1,138 @@
+.location-body {
+  width: 100%;
+  padding: 80px 8%;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.location-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.location-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.location-subtitle {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+  color: #666;
+}
+
+.location-heading h1 {
+  font-size: 48px;
+  margin: 0 0 18px;
+  font-weight: 700;
+}
+
+.location-description {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #666;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Location Cards */
+
+.location-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.location-card {
+  min-height: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.75),
+    rgba(0, 0, 0, 0.1)
+  );
+
+  background-color: #333;
+}
+
+.location-card-content {
+  width: 100%;
+  padding: 30px;
+  color: white;
+  box-sizing: border-box;
+}
+
+.location-card-content h2 {
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.location-card-content p {
+  margin: 0 0 20px;
+  font-size: 15px;
+}
+
+.location-card-content button {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  background-color: white;
+  color: #222;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.location-card-content button:hover {
+  background-color: #222;
+  color: white;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .location-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .location-heading h1 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .location-body {
+    padding: 60px 5%;
+  }
+
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .location-heading h1 {
+    font-size: 34px;
+  }
+
+  .location-description {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 760px) {
+  .location-body { padding-inline: 5%; }
+  .location-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .location-grid { grid-template-columns: 1fr; }
+  .location-card { min-height: 260px; }
+}

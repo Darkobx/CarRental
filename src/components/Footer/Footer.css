@@ -1,0 +1,231 @@
+/* =========================================
+   RACERZ FOOTER
+   ========================================= */
+
+.footer {
+    width: 100%;
+    background-color: #080808;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   MAIN FOOTER
+   ========================================= */
+
+.footer-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: 0 auto;
+
+    padding: 75px 0 60px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+
+    gap: 60px;
+}
+
+
+/* =========================================
+   BRAND
+   ========================================= */
+
+.footer-brand {
+    max-width: 350px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 20px;
+}
+
+.footer-logo h2 {
+    margin: 0;
+
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+}
+
+.footer-logo-icon {
+    font-size: 2rem;
+    color: #e63946;
+}
+
+.footer-brand p {
+    color: #999999;
+
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   FOOTER COLUMNS
+   ========================================= */
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-column h3 {
+    margin: 0 0 15px;
+
+    font-size: 1.05rem;
+    font-weight: 600;
+
+    color: #ffffff;
+}
+
+.footer-column a {
+    width: fit-content;
+
+    color: #999999;
+
+    font-size: 0.9rem;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #e63946;
+    transform: translateX(4px);
+}
+
+
+/* =========================================
+   CONTACT
+   ========================================= */
+
+.footer-contact p {
+    margin: 0;
+
+    color: #999999;
+
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   BOTTOM FOOTER
+   ========================================= */
+
+.footer-bottom {
+    width: 90%;
+    max-width: 1300px;
+
+    margin: 0 auto;
+
+    padding: 25px 0;
+
+    border-top: 1px solid #242424;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-bottom p {
+    margin: 0;
+
+    color: #666666;
+
+    font-size: 0.8rem;
+}
+
+
+/* =========================================
+   BOTTOM LINKS
+   ========================================= */
+
+.footer-bottom-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-bottom-links a {
+    color: #666666;
+
+    font-size: 0.8rem;
+
+    transition: color 0.3s ease;
+}
+
+.footer-bottom-links a:hover {
+    color: #ffffff;
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+
+        gap: 50px;
+    }
+
+    .footer-brand {
+        max-width: 450px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .footer-container {
+        width: 88%;
+
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding: 60px 0 45px;
+    }
+
+    .footer-brand {
+        max-width: 100%;
+    }
+
+    .footer-bottom {
+        width: 88%;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .footer-bottom-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+.footer-container { grid-template-columns: minmax(220px, 2fr) repeat(2, minmax(120px, 1fr)) minmax(180px, 1.4fr); }
+.footer-bottom { gap: 20px; flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .footer-container { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 24px; }
+}
+@media (max-width: 480px) {
+  .footer-container { grid-template-columns: 1fr; }
+  .footer-bottom-links { flex-wrap: wrap; }
+}

@@ -1,0 +1,333 @@
+/* =========================================
+   FLEET BODY
+   ========================================= */
+
+.fleet-body {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 100px 7%;
+
+    background-color: #f5f5f5;
+    color: #111111;
+}
+
+
+/* =========================================
+   FLEET HEADER
+   ========================================= */
+
+.fleet-header {
+    max-width: 800px;
+
+    margin: 0 auto 70px;
+
+    text-align: center;
+}
+
+.fleet-label {
+    display: block;
+
+    margin-bottom: 15px;
+
+    color: #e63946;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+}
+
+.fleet-header h1 {
+    margin: 0 0 20px;
+
+    font-size: clamp(2.5rem, 5vw, 4rem);
+
+    line-height: 1.1;
+}
+
+.fleet-header p {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    color: #666666;
+
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   CATALOG GRID
+   ========================================= */
+
+.fleet-catalog {
+    width: 100%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 35px;
+}
+
+
+/* =========================================
+   CAR CARD
+   ========================================= */
+
+.car-card {
+    overflow: hidden;
+
+    background-color: #ffffff;
+
+    border-radius: 12px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.14);
+}
+
+
+/* =========================================
+   CAR IMAGE
+   ========================================= */
+
+.car-image-container {
+    width: 100%;
+    height: 300px;
+
+    overflow: hidden;
+
+    background-color: #eeeeee;
+}
+
+.car-image {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    
+
+    transition: transform 0.5s ease;
+}
+
+.car-card:hover .car-image {
+    transform: scale(1.05);
+}
+
+
+/* =========================================
+   CAR INFORMATION
+   ========================================= */
+
+.car-info {
+    padding: 30px;
+}
+
+.car-info h2 {
+    margin: 0 0 25px;
+
+    font-size: 1.5rem;
+    line-height: 1.3;
+}
+
+
+/* =========================================
+   SPECIFICATIONS
+   ========================================= */
+
+.car-specs {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.spec {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+.spec-label {
+    color: #e63946;
+
+    font-size: 0.7rem;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+}
+
+.spec-value {
+    color: #555555;
+
+    font-size: 0.9rem;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   PRICE + BUTTON
+   ========================================= */
+
+.car-bottom {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding-top: 25px;
+}
+
+.price {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.price-label {
+    color: #888888;
+
+    font-size: 0.7rem;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+.price-value {
+    color: #111111;
+
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   RENT BUTTON
+   ========================================= */
+
+.rent-button {
+    padding: 13px 25px;
+
+    background-color: #e63946;
+
+    color: #ffffff;
+
+    border: none;
+
+    border-radius: 6px;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.rent-button:hover {
+    background-color: #c92f3b;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    .fleet-body {
+        padding: 80px 5%;
+    }
+
+    .fleet-catalog {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .fleet-body {
+        padding: 60px 5%;
+    }
+
+    .fleet-header {
+        margin-bottom: 45px;
+    }
+
+    .car-image-container {
+        height: 240px;
+    }
+
+    .car-info {
+        padding: 25px;
+    }
+
+    .car-bottom {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .rent-button {
+        width: 100%;
+    }
+
+}
+
+.fleet-body { padding-inline: clamp(18px, 5vw, 80px); }
+.fleet-header { max-width: 760px; margin-inline: auto; text-align: center; }
+.fleet-catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.car-card { min-width: 0; }
+.car-image { object-position: center; }
+.car-info h2 { overflow-wrap: anywhere; }
+
+@media (max-width: 760px) {
+    .fleet-catalog { grid-template-columns: 1fr; gap: 24px; }
+    .car-image-container { height: clamp(210px, 55vw, 320px); }
+    .car-info { padding: 22px; }
+    .car-bottom { flex-wrap: wrap; }
+    .rent-button { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .car-card, .car-image, .rent-button { transition: none; }
+}
